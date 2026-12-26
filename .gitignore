@@ -1,0 +1,23 @@
+# papers / rendered reports (keep local or in Drive)
+*.pdf
+
+# python / tooling / OS
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv*/
+venv*/
+.DS_Store
+
+# large sim binaries / downloads
+*.zip
+sim_envs/
+
+# demo recordings & large evaluation media (archived in Drive)
+demo/out/
+airsim_ntnu/out/
+results/airsim_ntnu/clips/
+*.mp4
+
+# large external teacher VAE checkpoint (archived in Drive)
+checkpoints/ntnu/ICRA_vae.pth
